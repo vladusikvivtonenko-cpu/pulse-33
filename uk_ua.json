@@ -1,0 +1,20 @@
+{
+  "screen.quickgrab.delay": "Пауза: %s мс",
+  "category.quickgrab": "Quick Grab",
+  "screen.quickgrab.title": "Quick Grab: керування",
+  "screen.quickgrab.key": "Слот %s: %s",
+  "screen.quickgrab.press": "> Натисніть клавішу (Esc — зняти) <",
+  "message.quickgrab.unavailable": "Недоступно у креативі, режимі спостерігача та верхи на транспорті з інвентарем",
+  "message.quickgrab.not_opened": "Інвентар не відкрився",
+  "message.quickgrab.nothing": "Слот порожній або курсор уже зайнятий",
+  "message.quickgrab.rejected": "Сервер не підтвердив взяття предмета",
+  "key.quickgrab.slot1": "Quick Grab: слот 1",
+  "key.quickgrab.slot2": "Quick Grab: слот 2",
+  "key.quickgrab.slot3": "Quick Grab: слот 3",
+  "key.quickgrab.slot4": "Quick Grab: слот 4",
+  "key.quickgrab.slot5": "Quick Grab: слот 5",
+  "key.quickgrab.slot6": "Quick Grab: слот 6",
+  "key.quickgrab.slot7": "Quick Grab: слот 7",
+  "key.quickgrab.slot8": "Quick Grab: слот 8",
+  "key.quickgrab.slot9": "Quick Grab: слот 9"
+}

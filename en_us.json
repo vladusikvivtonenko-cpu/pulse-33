@@ -1,0 +1,20 @@
+{
+  "screen.quickgrab.delay": "Delay: %s ms",
+  "category.quickgrab": "Quick Grab",
+  "screen.quickgrab.title": "Quick Grab: controls",
+  "screen.quickgrab.key": "Slot %s: %s",
+  "screen.quickgrab.press": "> Press a key (Esc to unbind) <",
+  "message.quickgrab.unavailable": "Not available in creative, spectator or while riding with an inventory",
+  "message.quickgrab.not_opened": "Inventory did not open",
+  "message.quickgrab.nothing": "Slot is empty or cursor is busy",
+  "message.quickgrab.rejected": "Server did not confirm the pickup",
+  "key.quickgrab.slot1": "Quick Grab: slot 1",
+  "key.quickgrab.slot2": "Quick Grab: slot 2",
+  "key.quickgrab.slot3": "Quick Grab: slot 3",
+  "key.quickgrab.slot4": "Quick Grab: slot 4",
+  "key.quickgrab.slot5": "Quick Grab: slot 5",
+  "key.quickgrab.slot6": "Quick Grab: slot 6",
+  "key.quickgrab.slot7": "Quick Grab: slot 7",
+  "key.quickgrab.slot8": "Quick Grab: slot 8",
+  "key.quickgrab.slot9": "Quick Grab: slot 9"
+}
